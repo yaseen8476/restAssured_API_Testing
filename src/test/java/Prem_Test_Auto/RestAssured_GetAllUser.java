@@ -1,0 +1,37 @@
+package Prem_Test_Auto;
+
+import static io.restassured.RestAssured.given;
+import static org.hamcrest.Matchers.equalTo;
+
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
+
+import org.testng.annotations.Test;
+import io.restassured.matcher.ResponseAwareMatcher;
+import io.restassured.response.Response;
+
+import static io.restassured.RestAssured.*;
+import static io.restassured.matcher.RestAssuredMatchers.*;
+import static org.hamcrest.Matchers.*;
+
+public class RestAssured_GetAllUser {
+	
+	@Test
+	void getUsers() {
+		
+		
+		given()
+		
+		.when()
+		.get("https://reqres.in/api/users?page=2")
+		
+		.then()
+		.statusCode(200)
+		.body("page", equalTo(2))
+		.log().all();
+	}
+
+}

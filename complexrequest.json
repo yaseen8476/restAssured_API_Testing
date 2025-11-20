@@ -1,0 +1,23 @@
+{
+  "entryDetails": [
+    {
+      "entryID": "E001",
+      "initiatorAccount": "123456789",
+      "network": "NEFT",
+      "amount": "10000",
+      "lei_number": "LEI123456",
+      "crn": "CRN789",
+      "categoryId": "CAT001",
+      "remarks": "Test transaction",
+      "attachmentFileDetails": {
+        "fileData": "Base64EncodedDataHere",
+        "fileName": "invoice.pdf"
+      },
+      "extraTransactionDetails": [
+        { "fieldKey": "IFSC", "fieldValue": "HDFC0001234" },
+        { "fieldKey": "Bank", "fieldValue": "HDFC Bank" },
+        { "fieldKey": "Branch", "fieldValue": "Kukatpally" }
+      ]
+    }
+  ]
+}

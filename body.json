@@ -1,0 +1,15 @@
+{
+    "name": "Madhan Kumar",
+    "job": "Automation Test Engineer",
+    "location": "Chennai",
+    "phone": "9999999999",
+    "courses": [
+        "Java",
+        "RestAssured",
+		"C",
+		"C++",
+		".Net",
+		"Azure Devops"
+    ]
+	
+}
